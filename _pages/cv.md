@@ -12,4 +12,4 @@ My current academic CV is available below.
 
 [**Download CV (PDF)**](/files/Moke_Wu_CV.pdf)
 
-*Last updated: September 2026.*
+*Last updated: December 2026.*
