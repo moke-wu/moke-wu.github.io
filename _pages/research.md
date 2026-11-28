@@ -11,19 +11,21 @@ My research focuses on the macroeconomic and financial effects of geopolitical r
 
 ## Working Papers
 
-### The Transmission of Global and Country-Specific GPR: International Evidence from 50 VARs
+### Geopolitical Risk Transmission: When Geography Matters
 
-*with [Sharada Nia Davidson](SHARADA_PERSONAL_WEBSITE)*
+*with [Sharada Nia Davidson](https://sites.google.com/view/sharadaniadavidson/home)*
+
 **Working paper.**  
-Presented at the Scottish Graduate Programme in Economics (SGPE) Conference, Crieff, 2026.
+
+**Presentations:** Scottish Graduate Programme in Economics (SGPE) Conference, Crieff, 2026; Scottish Economic Society (SES) Annual Conference, Edinburgh, 12–14 April 2027 (poster, forthcoming).
 
 **Abstract.**  
-Geopolitical Risk (GPR) can reflect global tensions or country-specific dynamics. This paper shows that its macro-financial transmission depends on this geographic scope. Estimating over 50 country-specific Bayesian VARs for advanced and emerging economies, we find that global GPR acts predominantly as an inflationary supply disturbance. Output contractions under global shocks are concentrated in the Americas, while several Asian economies record short-run expansions consistent with trade diversion. Country-specific GPR shocks instead generate more heterogeneous inflation outcomes once common global variation is accounted for, and monetary tightening after these shocks is concentrated among emerging markets. On the financial side, baseline estimates offer limited evidence of a systemic liquidity freeze or broad-based domestic capital flight. More systematic cross-border patterns instead emerge regionally, though the direction of adjustment differs across blocs. China-specific GPR shocks stimulate active intra-regional portfolio reallocation among multipolar Asian neighbours, while US-specific GPR is associated with substantially larger output contractions in Canada and Mexico and muted capital-flow responses on impact. Germany-originating GPR similarly drives cost-push inflation and monetary tightening among energy-supplying European neighbours. The geographic nature of a GPR shock is thus central to designing an appropriate policy response.
+Geopolitical risk (GPR) typically lowers economic activity. However, the relevance of different transmission channels is likely to depend on whether GPR reflects global tensions or country-specific risks. Estimating over 50 country-specific Bayesian vector autoregressions (VARs) for advanced and emerging economies, we distinguish between the effects of global GPR, country-specific GPR and GPR spillovers from major regional powers. Our results show that both global and country-specific GPR lead to output and equity market contractions in several economies, with equity market responses more widespread under country-specific GPR. However, there is substantial geographic heterogeneity. Elevated global GPR acts as an inflationary supply-side disturbance. Output contractions are concentrated in North and Latin America and monetary policy tends to loosen in several economies. In contrast, country-specific GPR shocks generate heterogeneous inflation outcomes, with higher short-term interest rates in several emerging economies. When considering both global and country-specific GPR, evidence of effects on gross capital flows is limited within a joint macro-financial framework. Spillovers from country-specific GPR in major regional powers such as the US, China, Brazil and Germany have heterogeneous effects across recipient economies in the same region. Notably, US GPR generates responses in Canada and Mexico that resemble those under global GPR, which is unsurprising given the close co-movement of the two indices, while the effects of China GPR on Asia-Pacific economies depend on whether English-language or local newspapers are used to measure GPR. Our findings therefore underscore that global and country-specific GPR have different effects which require distinct policy responses while reaffirming the importance of accounting for different perceptions of GPR.
 
 ---
 ## Work in Progress
 
-### Beyond the Average: Geopolitical Risk and Macroeconomic Dynamics
+### Time-varying Transmission of GPR Shocks
 
 *with [Ping Wu](https://pingwu.org/) and [Sharada Nia Davidson](https://sites.google.com/view/sharadaniadavidson/home)*
 
